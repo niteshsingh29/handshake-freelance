@@ -1,0 +1,6 @@
+# Local Harbor job outputs (run artifacts, not part of the task)
+jobs-*/
+jobs/
+
+# Downloaded archives
+*.tar.gz
